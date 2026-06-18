@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "notes-server": {
+      "command": "C:/pythonProjects/HOMEWORKS_AI/homework-8-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "C:/pythonProjects/HOMEWORKS_AI/homework-8-mcp/server.py"
+      ]
+    }
+  },
+  "coworkUserFilesPath": "C:\\Users\\HP\\Claude",
+  "preferences": {
+    "coworkScheduledTasksEnabled": false,
+    "coworkHipaaRestricted": false,
+    "ccdScheduledTasksEnabled": false,
+    "bypassPermissionsGateByAccount": {
+      "4681b627-7beb-4383-913e-51e39ba0d358": false
+    },
+    "coworkWebSearchEnabled": true,
+    "coworkModelAutoFallbackByAccount": {
+      "4681b627-7beb-4383-913e-51e39ba0d358": true
+    },
+    "remoteToolsDeviceName": "vladyslav",
+    "epitaxyPrefs": {
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": [],
+      "starred-session-groups": [],
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "customGroupAssignments": {},
+        "customGroupOrder": {}
+      }
+    }
+  }
+}
